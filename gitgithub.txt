@@ -1,0 +1,22 @@
+In software development, managing files and tracking changes manually becomes 
+difficult as projects grow. 
+Git and GitHub solve this problem by providing an organized way to maintain 
+project history and collaborate efficiently.
+
+What is Git?
+
+Git is a distributed version control system used to monitor and manage
+ changes made to files and source code over time. 
+ Instead of creating multiple folders like "project_final", 
+ "project_final2", or "latest_project", Git stores all modifications
+  systematically and allows developers to return to previous versions whenever needed.
+Git works locally on a computer and records every important update through commits.
+
+What is GitHub?
+
+GitHub is a cloud-based platform that stores Git repositories online.
+ It acts as a central workspace where developers can upload projects, 
+ collaborate with others, and access files from anywhere.
+
+GitHub also provides features such as repository sharing, 
+project visibility control, issue tracking, and team collaboration.

@@ -1,0 +1,21 @@
+Uses of Git
+
+Git is more than a file-saving tool; it acts like a project time machine.
+
+Some important uses include:
+
+• Tracks every change made in a project
+• Helps restore older versions when mistakes occur
+• Supports team collaboration without overwriting others' work
+• Maintains a complete development history
+• Allows experimentation using branches
+• Reduces risk of losing project files
+• Simplifies project management and updates
+• Provides backup through repository synchronization
+
+Why Git is Useful
+
+Git improves productivity because developers can focus on 
+building applications without worrying about losing previous work. 
+It keeps development organized and provides a structured workflow for 
+individual and team projects.
